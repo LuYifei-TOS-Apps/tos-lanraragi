@@ -1,0 +1,7 @@
+# LANraragi on TOS privacy policy
+
+Your NAS administrator operates this LANraragi instance. The application stores archives, titles, tags, summaries, thumbnails, reading progress where enabled, settings and the password hash so it can authenticate readers and manage the comic library. Archives and Valkey data reside on the NAS. The upstream application records connection details and logs values submitted on failed password attempts. Keep runtime logs private and avoid reusing passwords across services.
+
+Archives and associated metadata remain until the NAS administrator or library user removes them, subject to the NAS backup lifecycle. Use the library interface to view, correct or delete catalogue information and access original archives. For access to application data, log deletion or backup removal, contact the NAS administrator. Report package problems in the [package repository](https://github.com/LuYifei-TOS-Apps/tos-lanraragi/issues) without posting passwords or archive contents.
+
+Local uploads are stored on the NAS. Optional download and metadata plugins contact their configured sources and can send titles, URLs or identifiers. Docker Hub receives standard network request metadata when the NAS retrieves the image. The package generates a unique first-login password and enables authentication for library access. Use a trusted network or HTTPS and restrict access to application data and backups.
