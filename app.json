@@ -1,7 +1,7 @@
 {
   "id": "lanraragi",
-  "recipe": "lanraragi-v1",
-  "version": "0.9.82.1",
+  "recipe": "lanraragi-v2",
+  "version": "0.9.82.2",
   "publisher": "Lu Yifei",
   "help": "https://github.com/LuYifei-TOS-Apps/tos-lanraragi#readme",
   "official": "https://github.com/Difegue/LANraragi",
@@ -13,21 +13,21 @@
       "auth": "Difegue and contributors",
       "descript": "Catalogue and read local comic archives from a browser.",
       "important": "Connect on port 19194 and read the generated password using the app guide.",
-      "release_note": "Initial TOS package for LANraragi 0.9.82."
+      "release_note": "Run services and initial setup as non-root users."
     },
     "zh-cn": {
       "name": "LANraragi",
       "auth": "Difegue 与贡献者",
       "descript": "通过浏览器整理本地漫画压缩包并在线阅读。",
       "important": "请使用 19194 端口，并按使用指南读取首次生成的密码。",
-      "release_note": "首次发布 LANraragi 0.9.82 的 TOS 安装包。"
+      "release_note": "使用非 root 用户运行服务及初始化。"
     },
     "zh-hk": {
       "name": "LANraragi",
       "auth": "Difegue 與貢獻者",
       "descript": "透過瀏覽器整理本機漫畫壓縮檔與線上閱讀。",
       "important": "請使用 19194 連接埠，並依使用指南讀取首次產生的密碼。",
-      "release_note": "首次發佈 LANraragi 0.9.82 的 TOS 安裝套件。"
+      "release_note": "使用非 root 使用者執行服務與初始化。"
     }
   }
 }
